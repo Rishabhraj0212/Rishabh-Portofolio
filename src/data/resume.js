@@ -17,6 +17,7 @@ export const summary =
 
 export const stats = [
   { value: '2+', label: 'Years Experience' },
+  { value: '2+', label: 'Years Experience' },
   { value: '500+', label: 'Users Served' },
   { value: '3', label: 'Production Releases' },
   { value: '0', label: 'Critical Vulnerabilities' },
@@ -172,6 +173,33 @@ export const projects = [
     metric: null,
     noLinkLabel: 'Confidential',
     link: null,
+  },
+  {
+    icon: '💳',
+    color: 'green',
+    title: 'UPI Expense Tracker',
+    badge: 'AI-Powered',
+    badgeType: 'demo',
+    stack: [
+      'Android',
+      'Kotlin',
+      'Flutter',
+      'Dart',
+      'Riverpod',
+      'Drift / SQLite',
+      'Google Sheets',
+      'Grok API',
+    ],
+    desc: 'Expense tracking application with real-time UPI SMS and payment-notification parsing, offline-first transaction processing, Google Sheets sync, and an AI-powered expense assistant.',
+    features: [
+      'Implemented real-time UPI SMS and payment-notification parsing with duplicate transaction detection',
+      'Built offline-first transaction processing and local expense organization using Drift / SQLite',
+      'Integrated Google Sheets synchronization',
+      'Added a Grok-powered LLM expense agent for natural-language spending analysis and AI-assisted transaction queries',
+    ],
+    metric: null,
+    link: null,
+    noLinkLabel: 'Personal Project',
   },
   {
     icon: '💳',
